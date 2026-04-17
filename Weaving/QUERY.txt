@@ -1,0 +1,14 @@
+CREATE TABLE cartitems(
+	[cartid] [nchar](20) NULL,
+	[userid] [nchar](150) NULL,
+	[name] [nchar](150) NULL,
+	[quantity] [nchar](10) NULL,
+	[rate] [nchar](10) NULL,
+	[subtotal] [nchar](10) NULL,
+	[total] [nchar](10) NULL,
+	[custom] [nchar](300) NULL,
+	[notes] [nvarchar](max) NULL,
+	[createdate] [nchar](30) NULL,
+	[productid] [nchar](20) NULL,
+	[areas] [nvarchar](max) NULL
+) ON [PRIMARY]
